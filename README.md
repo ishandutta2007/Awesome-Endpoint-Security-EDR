@@ -1,18 +1,12 @@
-# Awesome-Endpoint-Security-EDR
+# Awesome Endpoint Security & EDR
 
-## Top Endpoint Security & EDR Ecosystem
+## Top Endpoint Detection & Response (EDR), XDR & DFIR Ecosystem
 
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Endpoint Detection & Response (EDR), XDR Telemetry, Behavioral Threat Hunting & Live Forensics*  
-
+**Curated Directory of Enterprise SaaS EDR Platforms & Open-Source Endpoint Security Tools**  
+*Focused on Endpoint Detection & Response (EDR), Extended Detection & Response (XDR), Behavioral Threat Hunting, eBPF Kernel Telemetry & Live Forensics (DFIR)*  
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Endpoint Security & EDR**. These tools continuously record process trees, network connections, file modifications, registry/kernel events, and memory artifacts across endpoints to detect advanced persistent threats (APTs), isolate compromised hosts, and automate forensic incident response.
+This repository is a comprehensive, up-to-date guide to **SaaS EDR platforms** and **open-source endpoint security projects** on GitHub. Modern EDR and XDR solutions continuously monitor process trees, network sockets, file integrity, registry/kernel events, and volatile memory artifacts to detect advanced persistent threats (APTs), isolate compromised hosts, and automate incident response.
 
 
 
