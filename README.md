@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Endpoint Detection and Response (EDR) market is estimated at **$5.5B–$7.5B+ in 2026–2027** (and over **$20B+** across broader endpoint security), growing at ~18–22% CAGR as enterprises replace legacy antivirus with behavioral XDR telemetry. The commercial SaaS market is **moderately concentrated**, led by hyperscale platform vendors (Microsoft, CrowdStrike, Palo Alto Networks, SentinelOne) capturing the majority of enterprise spend, while open-source alternatives thrive in self-hosted, transparent, and DFIR-focused environments.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
