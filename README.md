@@ -63,129 +63,74 @@ The global Endpoint Detection and Response (EDR) market is estimated at **$5.5Bâ
 
 ## Open-Source GitHub Projects
 
-
-
-- **[Wazuh](https://github.com)**  
-
-  Comprehensive open-source XDR and SIEM platform providing real-time endpoint telemetry, File Integrity Monitoring (FIM), vulnerability detection, and automated active response.
-
-
-
-- **[Velociraptor](https://github.com)**  
-
-  High-scale open-source endpoint visibility, digital forensics, and incident response (DFIR) platform enabling live VQL threat hunting and artifact collection across thousands of hosts.
-
-
-
-- **[Osquery](https://github.com)**  
-
+- **[Osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   Foundational open-source endpoint instrumentation agent exposing macOS, Windows, and Linux operating systems as relational SQL tables for real-time threat hunting.
 
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+  Comprehensive open-source XDR and SIEM platform providing real-time endpoint telemetry, File Integrity Monitoring (FIM), vulnerability detection, and automated active response.
 
-
-- **[Fleet (FleetDM)](https://github.com)**  
-
-  Open-source osquery fleet manager and MDM control plane enabling scheduled security queries, live incident response investigations, and automated vulnerability tracking.
-
-
-
-- **[OpenEDR (Comodo / Xcitium)](https://github.com)**  
-
-  Open-source endpoint detection and response agent capturing deep Windows kernel and process telemetry events for behavioral threat detection and hunting.
-
-
-
-- **[GRR Rapid Response](https://github.com)**  
-
-  Open-source incident response framework built for remote live forensics, raw memory/disk artifact triage, and fleet-wide hunting across enterprise endpoints.
-
-
-
-- **[OSSEC](https://github.com)**  
-
-  Battle-tested open-source Host-based Intrusion Detection System (HIDS) performing log correlation, integrity checking, rootkit detection, and active host containment.
-
-
-
-- **[Falco](https://github.com)**  
-
-  CNCF-graduated open-source runtime security engine leveraging Linux eBPF and kernel probes to detect anomalous host and container behaviors in real time.
-
-
-
-- **[Tetragon (Cilium)](https://github.com)**  
-
-  Open-source eBPF-based security observability and runtime enforcement tool capable of tracing process lifecycles and synchronously blocking malicious syscalls in the kernel.
-
-
-
-- **[Tracee (Aqua Security)](https://github.com)**  
-
-  Open-source Linux runtime security and forensics tool powered by eBPF to capture system calls, detect behavioral signatures, and extract forensic artifacts.
-
-
-
-- **[Sysmon for Linux](https://github.com)**  
-
-  Official open-source Linux port of Microsoft Sysinternals System Monitor using eBPF to log process creations, network sockets, and file activity for EDR pipelines.
-
-
-
-- **[Auditbeat (Elastic)](https://github.com)**  
-
+- **[Auditbeat (Elastic Beats)](https://github.com/elastic/beats)** [![GitHub stars](https://img.shields.io/github/stars/elastic/beats?style=social&color=white)](https://github.com/elastic/beats/stargazers)  
   Lightweight open-source audit shipper collecting Linux audit framework events, file integrity changes, and system metrics for real-time endpoint monitoring.
 
+- **[Sigma](https://github.com/SigmaHQ/sigma)** [![GitHub stars](https://img.shields.io/github/stars/SigmaHQ/sigma?style=social&color=white)](https://github.com/SigmaHQ/sigma/stargazers)  
+  Generic, vendor-agnostic endpoint and SIEM detection rule format translatable into Wazuh, Elastic, OpenSearch, and Splunk queries.
 
-
-- **[Santa (North Pole Security / Google)](https://github.com)**  
-
-  Open-source binary authorization and execution monitoring daemon for macOS providing granular process telemetry and cryptographic allow/block enforcement.
-
-
-
-- **[Aurora Agent (Nextron Systems)](https://github.com)**  
-
-  Lightweight open-source/free endpoint agent applying Sigma detection rules directly onto local Windows Event Tracing (ETW) streams in real time.
-
-
-
-- **[Chainsaw](https://github.com)**  
-
-  Fast open-source forensic hunting and incident response tool written in Rust for rapidly searching Windows Event Logs and MFT artifacts using Sigma and Tau rules.
-
-
-
-- **[Hayabusa](https://github.com)**  
-
-  High-speed open-source Windows event log fast forensics timeline generator and threat-hunting engine built in Rust with built-in Sigma rule matching.
-
-
-
-- **[Loki (Simple IOC and Incident Response Scanner)](https://github.com)**  
-
-  Open-source endpoint Indicator of Compromise (IoC) scanner combining file name regex, YARA rules, hash checks, and process anomaly detection.
-
-
-
-- **[YARA](https://github.com)**  
-
+- **[YARA](https://github.com/VirusTotal/yara)** [![GitHub stars](https://img.shields.io/github/stars/VirusTotal/yara?style=social&color=white)](https://github.com/VirusTotal/yara/stargazers)  
   Industry-standard open-source pattern-matching engine enabling EDR agents and incident responders to scan endpoint processes and files for malware signatures.
 
+- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+  CNCF-graduated open-source runtime security engine leveraging Linux eBPF and kernel probes to detect anomalous host and container behaviors in real time.
 
+- **[ClamAV](https://github.com/Cisco-Talos/clamav)** [![GitHub stars](https://img.shields.io/github/stars/Cisco-Talos/clamav?style=social&color=white)](https://github.com/Cisco-Talos/clamav/stargazers)  
+  Open-source signature-based antivirus and malware scanning engine across Linux, Windows, and macOS endpoints.
 
-### Additional Strong Open-Source Options
+- **[Fleet (FleetDM)](https://github.com/fleetdm/fleet)** [![GitHub stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
+  Open-source osquery fleet manager and MDM control plane enabling scheduled security queries, live incident response investigations, and automated vulnerability tracking.
 
+- **[Tetragon (Cilium)](https://github.com/cilium/tetragon)** [![GitHub stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
+  Open-source eBPF-based security observability and runtime enforcement tool capable of tracing process lifecycles and synchronously blocking malicious syscalls in the kernel.
 
+- **[GRR Rapid Response](https://github.com/google/grr)** [![GitHub stars](https://img.shields.io/github/stars/google/grr?style=social&color=white)](https://github.com/google/grr/stargazers)  
+  Open-source incident response framework built for remote live forensics, raw memory/disk artifact triage, and fleet-wide hunting across enterprise endpoints.
 
-- **[Sigma](https://github.com)** for generic, vendor-agnostic endpoint and SIEM detection rules translatable into Wazuh, Elastic, OpenSearch, and Splunk queries.
+- **[OSSEC](https://github.com/ossec/ossec-hids)** [![GitHub stars](https://img.shields.io/github/stars/ossec/ossec-hids?style=social&color=white)](https://github.com/ossec/ossec-hids/stargazers)  
+  Battle-tested open-source Host-based Intrusion Detection System (HIDS) performing log correlation, integrity checking, rootkit detection, and active host containment.
 
-- **[TheHive](https://github.com)** for collaborative open-source SOC case management and alert triage tied to endpoint investigations.
+- **[Volatility 3](https://github.com/volatilityfoundation/volatility3)** [![GitHub stars](https://img.shields.io/github/stars/volatilityfoundation/volatility3?style=social&color=white)](https://github.com/volatilityfoundation/volatility3/stargazers)  
+  Advanced open-source volatile RAM memory forensics framework to uncover injected code, rootkits, and hidden processes on compromised endpoints.
 
-- **[Volatility 3](https://github.com)** for advanced open-source volatile RAM memory forensics to uncover injected code and rootkits on compromised endpoints.
+- **[Tracee (Aqua Security)](https://github.com/aquasecurity/tracee)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/tracee?style=social&color=white)](https://github.com/aquasecurity/tracee/stargazers)  
+  Open-source Linux runtime security and forensics tool powered by eBPF to capture system calls, detect behavioral signatures, and extract forensic artifacts.
 
-- **[ClamAV](https://github.com)** for open-source signature-based malware scanning across Linux, Windows, and macOS endpoints.
+- **[Velociraptor](https://github.com/Velocidex/velociraptor)** [![GitHub stars](https://img.shields.io/github/stars/Velocidex/velociraptor?style=social&color=white)](https://github.com/Velocidex/velociraptor/stargazers)  
+  High-scale open-source endpoint visibility, digital forensics, and incident response (DFIR) platform enabling live VQL threat hunting and artifact collection across thousands of hosts.
 
-- Many community **Sysmon modular configurations (SwiftOnSecurity / Olaf Hartong)** and **Velociraptor VQL hunting artifact packs**.
+- **[TheHive](https://github.com/TheHive-Project/TheHive)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/TheHive?style=social&color=white)](https://github.com/TheHive-Project/TheHive/stargazers)  
+  Collaborative open-source SOC case management and alert triage platform tied to endpoint investigations and automated incident response.
+
+- **[Loki (Simple IOC and Incident Response Scanner)](https://github.com/Neo23x0/Loki)** [![GitHub stars](https://img.shields.io/github/stars/Neo23x0/Loki?style=social&color=white)](https://github.com/Neo23x0/Loki/stargazers)  
+  Open-source endpoint Indicator of Compromise (IoC) scanner combining file name regex, YARA rules, hash checks, and process anomaly detection.
+
+- **[Chainsaw](https://github.com/WithSecureLabs/chainsaw)** [![GitHub stars](https://img.shields.io/github/stars/WithSecureLabs/chainsaw?style=social&color=white)](https://github.com/WithSecureLabs/chainsaw/stargazers)  
+  Fast open-source forensic hunting and incident response tool written in Rust for rapidly searching Windows Event Logs and MFT artifacts using Sigma and Tau rules.
+
+- **[Hayabusa](https://github.com/Yamato-Security/hayabusa)** [![GitHub stars](https://img.shields.io/github/stars/Yamato-Security/hayabusa?style=social&color=white)](https://github.com/Yamato-Security/hayabusa/stargazers)  
+  High-speed open-source Windows event log fast forensics timeline generator and threat-hunting engine built in Rust with built-in Sigma rule matching.
+
+- **[OpenEDR (Comodo / Xcitium)](https://github.com/ComodoSecurity/openedr)** [![GitHub stars](https://img.shields.io/github/stars/ComodoSecurity/openedr?style=social&color=white)](https://github.com/ComodoSecurity/openedr/stargazers)  
+  Open-source endpoint detection and response agent capturing deep Windows kernel and process telemetry events for behavioral threat detection and hunting.
+
+- **[Sysmon for Linux](https://github.com/Sysinternals/SysmonForLinux)** [![GitHub stars](https://img.shields.io/github/stars/Sysinternals/SysmonForLinux?style=social&color=white)](https://github.com/Sysinternals/SysmonForLinux/stargazers)  
+  Official open-source Linux port of Microsoft Sysinternals System Monitor using eBPF to log process creations, network sockets, and file activity for EDR pipelines.
+
+- **[Kunai](https://github.com/kunai-project/kunai)** [![GitHub stars](https://img.shields.io/github/stars/kunai-project/kunai?style=social&color=white)](https://github.com/kunai-project/kunai/stargazers)  
+  Open-source eBPF-based Linux threat-hunting and security monitoring tool providing rich process, network, and filesystem telemetry with low overhead.
+
+- **[Santa (North Pole Security / Google)](https://github.com/northpolesec/santa)** [![GitHub stars](https://img.shields.io/github/stars/northpolesec/santa?style=social&color=white)](https://github.com/northpolesec/santa/stargazers)  
+  Open-source binary authorization and execution monitoring daemon for macOS providing granular process telemetry and cryptographic allow/block enforcement.
+
+- **[osctrl](https://github.com/jmpsec/osctrl)** [![GitHub stars](https://img.shields.io/github/stars/jmpsec/osctrl?style=social&color=white)](https://github.com/jmpsec/osctrl/stargazers)  
+  Fast, open-source osquery fleet management and endpoint monitoring control plane designed for distributed threat hunting and live query orchestration.
 
 
 
