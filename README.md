@@ -1,3 +1,5 @@
+![Awesome Endpoint Security & EDR Banner](assets/banner.svg)
+
 # Awesome Endpoint Security & EDR
 
 ## Top Endpoint Detection & Response (EDR), XDR & DFIR Ecosystem
