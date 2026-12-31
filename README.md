@@ -1,6 +1,6 @@
 ![Awesome Endpoint Security & EDR Banner](assets/banner.svg)
 
-# Awesome Endpoint Security & EDR
+# 🛡️ Awesome Endpoint Security & EDR
 
 ## Top Endpoint Detection & Response (EDR), XDR & DFIR Ecosystem
 
@@ -24,7 +24,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -36,11 +36,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global Endpoint Detection and Response (EDR) market is estimated at **$5.5B–$7.5B+ in 2026–2027** (and over **$20B+** across broader endpoint security), growing at ~18–22% CAGR as enterprises replace legacy antivirus with behavioral XDR telemetry. The commercial SaaS market is **moderately concentrated**, led by hyperscale platform vendors (Microsoft, CrowdStrike, Palo Alto Networks, SentinelOne) capturing the majority of enterprise spend, while open-source alternatives thrive in self-hosted, transparent, and DFIR-focused environments.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,7 +57,7 @@ The global Endpoint Detection and Response (EDR) market is estimated at **$5.5B�
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
 - **[Osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   Foundational open-source endpoint instrumentation agent exposing macOS, Windows, and Linux operating systems as relational SQL tables for real-time threat hunting.
@@ -134,7 +134,7 @@ The global Endpoint Detection and Response (EDR) market is estimated at **$5.5B�
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
