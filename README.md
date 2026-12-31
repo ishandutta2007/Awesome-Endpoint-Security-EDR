@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Elastic Defend (Elastic Security)](https://elastic.co)**  
-
-  Cloud-native EDR and prevention agent integrated with Elastic Security offering behavioral ransomware protection, memory threat detection, and live OSQuery response.
-
-
-
-- **[CrowdStrike Falcon Insight XDR](https://crowdstrike.com)**  
-
-  Industry-leading cloud-delivered EDR platform capturing continuous endpoint telemetry with AI behavioral analytics, threat graph correlation, and remote host containment.
-
-
-
-- **[SentinelOne Singularity Complete](https://sentinelone.com)**  
-
-  Autonomous EDR platform featuring Storyline behavioral correlation, real-time threat containment, deep visibility hunting, and automated ransomware rollback.
-
-
-
-- **[Microsoft Defender for Endpoint](https://microsoft.com)**  
-
-  Enterprise EDR and XDR suite providing continuous behavioral sensors, automated investigation and remediation (AIR), and threat & vulnerability management.
-
-
-
-- **[VMware Carbon Black EDR (Broadcom)](https://broadcom.com)**  
-
-  Continuous endpoint recording and threat-hunting platform enabling security teams to visualize complete attack chains and isolate compromised endpoints in real time.
-
-
-
-- **[Cybereason Defense Platform](https://cybereason.com)**  
-
-  Operation-centric EDR and XDR platform correlating low-level endpoint telemetry across enterprise fleets to detect and remediate multi-stage MalOp attacks.
-
-
-
-- **[Palo Alto Cortex XDR](https://paloaltonetworks.com)**  
-
-  Extended detection and response platform unifying endpoint behavioral monitoring with network firewall and cloud telemetry for root-cause analysis.
-
-
-
-- **[Sophos Intercept X Advanced with XDR](https://sophos.com)**  
-
-  Endpoint detection and response solution combining deep-learning malware prevention, exploit mitigation, and synchronized threat hunting across endpoints and servers.
-
-
-
-- **[Trend Micro Vision One (Endpoint Sensor)](https://trendmicro.com)**  
-
-  Cloud XDR and EDR platform providing continuous activity monitoring, root-cause attack diagramming, and automated endpoint isolation.
-
-
-
-- **[Bitdefender GravityZone EDR](https://bitdefender.com)**  
-
-  Cloud-hosted endpoint detection and response platform featuring cross-endpoint attack visualization, sandbox detonation, and guided incident response.
+| Platform | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Elastic Defend (Elastic Security)](https://elastic.co)** | Cloud-native EDR and prevention agent integrated with Elastic Security offering behavioral ransomware protection, memory threat detection, and live OSQuery response. | From ~$95/mo (Elastic Cloud) or ~$4–$5/endpoint/mo | 14-day free Elastic Cloud trial (no CC required); self-hosted Basic tier free forever |
+| **[CrowdStrike Falcon Insight XDR](https://crowdstrike.com)** | Industry-leading cloud-delivered EDR platform capturing continuous endpoint telemetry with AI behavioral analytics, threat graph correlation, and remote host containment. | From $59.99/device/yr (Falcon Go) / $184.99/device/yr (EDR) | 15-day free trial (full Falcon Prevent & Insight capabilities) |
+| **[SentinelOne Singularity Complete](https://sentinelone.com)** | Autonomous EDR platform featuring Storyline behavioral correlation, real-time threat containment, deep visibility hunting, and automated ransomware rollback. | From $69.99/endpoint/yr (Core) / $179.99/endpoint/yr (Complete) | 14-day free trial via partner/demo environment |
+| **[Microsoft Defender for Endpoint](https://microsoft.com)** | Enterprise EDR and XDR suite providing continuous behavioral sensors, automated investigation and remediation (AIR), and threat & vulnerability management. | From $3.00/user/mo (Defender for Business) | 30-day free trial (up to 25 users, full Plan 2 features) |
+| **[VMware Carbon Black EDR (Broadcom)](https://broadcom.com)** | Continuous endpoint recording and threat-hunting platform enabling security teams to visualize complete attack chains and isolate compromised endpoints in real time. | From ~$30/endpoint/yr (Standard) | 14-day free trial / guided PoC evaluation |
+| **[Cybereason Defense Platform](https://cybereason.com)** | Operation-centric EDR and XDR platform correlating low-level endpoint telemetry across enterprise fleets to detect and remediate multi-stage MalOp attacks. | From ~$30/endpoint/yr (Core EDR) | 14-day free PoC trial for qualified organizations |
+| **[Palo Alto Cortex XDR](https://paloaltonetworks.com)** | Extended detection and response platform unifying endpoint behavioral monitoring with network firewall and cloud telemetry for root-cause analysis. | From ~$70/endpoint/yr (Cortex XDR Pro) | 30-day free trial (up to 100 endpoints) |
+| **[Sophos Intercept X Advanced with XDR](https://sophos.com)** | Endpoint detection and response solution combining deep-learning malware prevention, exploit mitigation, and synchronized threat hunting across endpoints and servers. | From ~$28/user/yr (Advanced) / ~$48/user/yr (with XDR) | 30-day free trial (unlimited endpoints, full XDR features) |
+| **[Trend Micro Vision One (Endpoint Sensor)](https://trendmicro.com)** | Cloud XDR and EDR platform providing continuous activity monitoring, root-cause attack diagramming, and automated endpoint isolation. | From ~$26/endpoint/yr (Endpoint Security Standard) | 30-day free trial (full Vision One XDR console) |
+| **[Bitdefender GravityZone EDR](https://bitdefender.com)** | Cloud-hosted endpoint detection and response platform featuring cross-endpoint attack visualization, sandbox detonation, and guided incident response. | From ~$60–$88/device/yr (Business Security Premium) | 30-day free trial (full GravityZone EDR & Sandbox features) |
 
 
 
